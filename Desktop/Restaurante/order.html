@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ORDER</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="background-image:url(https://images.pexels.com/photos/32371282/pexels-photo-32371282.jpeg);background-size:cover;">
+<div class="navbar">
+     <a href="css.html" class="a">HOMEPAGE</a>
+     <a href="menu.html" class="a">MENU</a>
+     <a href="order.html" class="a">ORDER</a>
+     </div>
+
+
+    <h1 style="color:blue;"> <i>HOW TO MAKE AN ORDER ONLINE</i></h1>
+         
+    <script>
+  function addOrder(){
+         // Get form values
+            let fullname = document.getElementById("fullname").value;
+            let email = document.getElementById("email").value;
+            let phoneNumber = document.getElementById("phonenumber").value;
+            let location = document.getElementById("location").value;
+
+            // Get table
+            let table = document.getElementById("orderTable");
+
+            // Create new row
+            let newRow = table.insertRow();
+
+            // Create cells and add values to cells
+            newRow.insertCell(0).innerHTML = fullname;
+            newRow.insertCell(1).innerHTML = email;
+            newRow.insertCell(2).innerHTML = phoneNumber;
+            newRow.insertCell(3).innerHTML = location;
+
+            // Display success message
+            document.getElementById("latestOrder").innerHTML =
+                "Order placed successfully! Thank you for your order.";
+
+            // Clear form fields
+            document.getElementById("fullname").value = "";
+            document.getElementById("email").value = "";
+            document.getElementById("phonenumber").value = "";
+            document.getElementById("location").value = "";
+
+            return false; // Prevent form submission
+        }
+    </script>
+
+<h2>Customer Orders</h2>
+<table id="orderTable">
+   <tr><th>FullName</th><th>EmailAddress</th><th>PhoneNumber</th><th>Location</th></tr>
+   <tr><td>Franklin</td><td>franklin@gmail.com</td><td>0116346169</td><td>Karen</td></tr>
+</table>
+
+<h2>Place your Order</h2>
+
+<form onSubmit="return addOrder()">
+      <!--Text Boxes-->
+<label for="fullname">Full Name:</label>
+<input type="text" id="fullname" name="fullname"><br><br>
+
+<label for="email">Email Address:</label>
+<input type="text" id="email" name="email"><br><br>
+
+<label for="phonenumber">Phone Number:</label>
+<input type="text" id="phonenumber" name="phonenumber"><br><br>
+
+<label for="location">Location:</label>
+<input type="text" id="location" name="location"><br><br>
+
+select Meal: <br>
+<select id="meal">
+        <option>Lasagna</option>
+        <option>Taco</option>
+        <option>Tortilla</option>
+        <option>Pasta x Beef ster</option>
+        <option>Tamalles</option>
+        <option>Burrito</option>
+</select><br>
+
+     <button type="button" onclick="addOrder()">  
+         Add Order
+    </button>
+</form>
+<h2 id="latestOrder"></h2>
+
+
+</body>
+</html>
+
+
+
+
+
+
+

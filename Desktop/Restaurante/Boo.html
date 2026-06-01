@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ❤️</title>
+    <style>
+        :root {
+            --primary-color: #ff4d6d;
+            --secondary-color: #ff85a1;
+            --bg-color: #fff0f3;
+            --text-color: #590d22;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+        body { background-color: var(--bg-color); color: var(--text-color); overflow-x: hidden; }
+
+        /* Header */
+        header {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(255, 240, 243, 0.8), rgba(255, 240, 243, 0.9)), 
+                        url('https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1200') no-repeat center center/cover;
+            padding: 20px;
+        }
+
+        h1 { font-size: 2.8rem; margin-bottom: 20px; color: var(--primary-color); animation: heartbeat 1.5s infinite; }
+
+        /* Apology Section */
+        .apology-box {
+            background: var(--white);
+            max-width: 700px;
+            margin: -50px auto 50px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 77, 109, 0.15);
+            text-align: center;
+            border: 2px solid var(--secondary-color);
+            position: relative;
+            z-index: 2;
+        }
+
+        .apology-text { font-size: 1.2rem; line-height: 1.6; font-style: italic; margin-bottom: 15px; }
+
+        /* Sections */
+        .section { padding: 60px 20px; max-width: 900px; margin: 0 auto; }
+        h2 { text-align: center; font-size: 2rem; margin-bottom: 30px; color: var(--primary-color); }
+
+        /* Timeline */
+        .timeline { position: relative; margin: 40px 0; }
+        .timeline::before { content: ''; position: absolute; left: 50%; width: 2px; height: 100%; background: var(--secondary-color); transform: translateX(-50%); }
+        .timeline-item { padding: 15px 30px; position: relative; width: 50%; }
+        .timeline-item.left { left: 0; text-align: right; }
+        .timeline-item.right { left: 50%; text-align: left; }
+        .timeline-content { background: var(--white); padding: 15px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+
+        /* Gallery */
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+        .gallery-item { border-radius: 12px; overflow: hidden; aspect-ratio: 1; cursor: pointer; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: 0.3s; }
+        .gallery-item:hover img { transform: scale(1.05); }
+
+        /* Promise Card */
+        .promise-card {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        @keyframes heartbeat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+
+        @media (max-width: 768px) {
+            .timeline::before { left: 20px; }
+            .timeline-item { width: 100%; left: 0 !important; text-align: left !important; padding-left: 45px; }
+            .apology-box { margin: -30px 20px 30px; padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>A Message for You</h1>
+        <p>Because you mean the world to me.</p>
+    </header>
+
+    <div class="apology-box">
+        <p class="apology-text">"I’ve been doing a lot of thinking lately..."</p>
+        <p style="font-size: 1.3rem; font-weight: bold; color: var(--primary-color);">I am really sorry.</p>
+        <p style="margin-top: 15px; color: #666;">I know I haven't been perfect, but please know that you are my priority. I promise to be a better person in the coming days and to cherish us more than ever.</p>
+    </div>
+
+    <section class="section">
+        <h2>Our Best Days</h2>
+        <div class="timeline">
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <h3>The Start</h3>
+                    <p>When everything just clicked.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <h3>Favorite Memory</h3>
+                    <p>That day we couldn't stop laughing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: rgba(255, 255, 255, 0.5); border-radius: 30px;">
+        <h2>Moments I Cherish</h2>
+        
+            <img src="C:\Users\Administrator\Desktop\pic\pic1.jpeg">
+            <img src="C:\Users\Administrator\Downloads\IMG_20240813_232408.jpg">
+            
+    </section>
+
+    <section class="section">
+        <div class="promise-card">
+            <h2 style="color: white; margin-bottom: 15px;">My Promise to You</h2>
+            <p style="font-size: 1.1rem;">To listen more, to understand better, and to never stop trying for us.</p>
+            <div style="font-size: 2rem; margin-top: 20px;">🔗❤️</div>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 40px; color: var(--secondary-color); opacity: 0.7;">
+        Forever & Always
+    </footer>
+
+</body>
+</html>
